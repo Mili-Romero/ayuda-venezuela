@@ -113,6 +113,14 @@
             >
               {{ eliminandoId === publicacion.id ? 'Eliminando...' : 'Eliminar' }}
             </button>
+            <!-- Botón de edición -->
+            <button
+              type="button"
+              class="boton-editar"
+              @click="editarNoticia(publicacion)"
+            >
+              Editar
+            </button>
           </li>
         </ul>
       </section>
