@@ -33,7 +33,7 @@
             </button>
           </li>
           
-          <!-- 2. NUEVO DROPDOWN: GESTIÓN DE CRISIS CIENTÍFICA (CORREGIDO) -->
+          <!-- 2. NUEVO DROPDOWN: GESTIÓN DE CRISIS  -->
           <li class="has-dropdown">
             <button
               type="button"
@@ -48,10 +48,10 @@
               <li><a href="#" @click.prevent.stop="selectInfo('prevencion-inundaciones')">🌊 Inundaciones</a></li>
             </ul>
           </li>
-
+          <li><a href="#" class="nav-item" :class="{ active: activeSection === 'about' }" :aria-current="activeSection === 'about' ? 'page' : undefined" @click.prevent.stop="selectInfo('about')">Sobre nosotros</a></li>
           <li><a href="#" class="nav-item" :class="{ active: activeSection === 'noticias' }" :aria-current="activeSection === 'noticias' ? 'page' : undefined" @click.prevent.stop="selectInfo('noticias')">Noticias</a></li>
           <li><a href="#" class="nav-item" :class="{ active: activeSection === 'contacto' }" :aria-current="activeSection === 'contacto' ? 'page' : undefined" @click.prevent.stop="selectInfo('contacto')">Contacto</a></li>
-          <li><a href="#" class="nav-item" :class="{ active: activeSection === 'admin' }" :aria-current="activeSection === 'admin' ? 'page' : undefined" @click.prevent.stop="selectInfo('admin')">Administración</a></li>
+          <li><a href="#" class="nav-item" :class="{ active: activeSection === 'admin' }" :aria-current="activeSection === 'admin' ? 'page' : undefined" @click.prevent.stop="selectInfo('admin')">Login</a></li>
         </ul>
       </nav>
 
@@ -80,9 +80,10 @@
         <!-- Opciones de Gestión de Crisis añadidas directo al flujo móvil -->
         <li><a href="#" class="nav-item" :class="{ active: activeSection === 'prevencion-sismos' }" :aria-current="activeSection === 'prevencion-sismos' ? 'page' : undefined" @click.prevent.stop="selectInfo('prevencion-sismos')">🌋 Guía Terremotos</a></li>
         <li><a href="#" class="nav-item" :class="{ active: activeSection === 'prevencion-inundaciones' }" :aria-current="activeSection === 'prevencion-inundaciones' ? 'page' : undefined" @click.prevent.stop="selectInfo('prevencion-inundaciones')">🌊 Guía Inundaciones</a></li>
+        <li><a href="#" class="nav-item" :class="{ active: activeSection === 'about' }" :aria-current="activeSection === 'about' ? 'page' : undefined" @click.prevent.stop="selectInfo('about')">Sobre nosotros</a></li>
         <li><a href="#" class="nav-item" :class="{ active: activeSection === 'noticias' }" :aria-current="activeSection === 'noticias' ? 'page' : undefined" @click.prevent.stop="selectInfo('noticias')">Noticias</a></li>
         <li><a href="#" class="nav-item" :class="{ active: activeSection === 'contacto' }" :aria-current="activeSection === 'contacto' ? 'page' : undefined" @click.prevent.stop="selectInfo('contacto')">Contacto</a></li>
-        <li><a href="#" class="nav-item" :class="{ active: activeSection === 'admin' }" :aria-current="activeSection === 'admin' ? 'page' : undefined" @click.prevent.stop="selectInfo('admin')">Administración</a></li>
+        <li><a href="#" class="nav-item" :class="{ active: activeSection === 'admin' }" :aria-current="activeSection === 'admin' ? 'page' : undefined" @click.prevent.stop="selectInfo('admin')">Login</a></li>
       </ul>
     </div>
 
