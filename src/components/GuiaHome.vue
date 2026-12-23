@@ -21,16 +21,6 @@
               :src="censo.imagenUrl"
               :alt="`Imagen informativa: ${censo.titulo}`"
             />
-            <video
-              class="censo-video"
-              controls
-              preload="metadata"
-              :poster="censo.imagenUrl"
-              :src="censo.videoUrl"
-              aria-label="Video explicativo del registro de constructores"
-            >
-              Tu navegador no admite la reproducción de video.
-            </video>
           </div>
 
           <div class="censo-texto">
