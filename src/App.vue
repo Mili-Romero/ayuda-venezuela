@@ -10,6 +10,9 @@
         <div v-else-if="activeInfoSection === 'contacto'" class="panel-seccion">
           <Contact />
         </div>
+        <div v-else-if="activeInfoSection === 'about'" class="panel-seccion">
+          <About />
+        </div>
         <div v-else-if="activeInfoSection === 'noticias'" class="panel-seccion">
           <NoticiasView />
         </div>
@@ -72,6 +75,7 @@ import Inundaciones from './components/prevencion/Inundaciones.vue'
 import Contact from '@/views/Contact.vue'
 import AdminPanel from '@/views/AdminPanel.vue'
 import NoticiasView from '@/views/NoticiasView.vue'
+import About from '@/views/About.vue'
 import GuiaHome from './components/GuiaHome.vue'
 
 
