@@ -303,8 +303,22 @@ function selectInfo(section) {
 }
 
 @media (max-width: 480px) {
-  /* En teléfonos muy pequeños, ocultamos el eslogan para evitar romper la distribución lateral */
-  .logo-texto-lateral .eslogan { display: none; }
-  .logo-texto-lateral .estrellas { margin-bottom: 0; }
+  .logo-contenedor-flexible {
+    gap: 8px;
+  }
+  .logo-circulo-recorte {
+    width: 40px;
+    height: 40px;
+  }
+  .logo-texto-lateral .marca {
+    font-size: 17px;
+  }
+  .logo-texto-lateral .eslogan {
+    display: block;
+    font-size: 8.5px;
+    max-width: 145px;
+    line-height: 1.15;
+  }
 }
+
 </style>
